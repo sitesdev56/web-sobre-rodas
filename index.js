@@ -7,13 +7,13 @@ const motorcycles = [
     year: "2007",
     engine: "150cc",
     description: "Clássica e confiável, perfeita para o dia a dia.",
-    image: "../src/img/150-vermelha-2(1)(1).png",
+    image: "./src/img/150-vermelha-2(1)(1).png",
     biography:
       "A CG 150 vermelha é uma motocicleta que adquirir em 2022 e desde então ela foi minha fiel companheira em todas as jornadas até 2024. Com seu motor de 150cc, ela oferece uma performance confiável e econômica, ideal para o uso diário na cidade. A cor vermelha vibrante não só chama atenção, mas também reflete minha paixão por motocicletas. Ao longo dos anos, essa moto me proporcionou inúmeras aventuras e memórias inesquecíveis.",
     galleryImages: [
       
     ],
-    videoUrl: "../src/video/150-vermelha.mp4",
+    videoUrl: "./src/video/150-vermelha.mp4",
   },
 
   {
@@ -23,13 +23,13 @@ const motorcycles = [
     year: "2016/2017",
     engine: "160cc",
     description: "Naked Design agressivo e performance excepcional.",
-    image: "../src/img/160-start-1.jpeg",
+    image: "./src/img/160-start-1.jpeg",
     biography:
       "A Start 160 é uma naked que combina design agressivo com performance excepcional. Comprei essa moto em 2024 e desde então ela foi minha companheira fiel em diversas aventuras urbanas e estradeiras até 2025. O motor de 160cc oferece uma resposta rápida e ágil, perfeita para o trânsito da cidade, enquanto o visual robusto chama atenção por onde passa.",
     galleryImages: [
       
     ],
-    videoUrl: "../src/video/160-start.mp4",
+    videoUrl: "./src/video/160-start.mp4",
   },
 
   {
@@ -39,13 +39,13 @@ const motorcycles = [
     year: "2010",
     engine: "150cc",
     description: "Tricilíndrica versátil com performance emocionante e design moderno.",
-    image: "../src/img/150-preta-2.jpeg",
+    image: "./src/img/150-preta-2.jpeg",
     biography:
       "A Titan 150 é uma motocicleta que adquirir em 2025 e desde então tem sido minha fiel companheira em todas as jornadas. Com seu motor de 150cc, ela oferece uma performance confiável e econômica, ideal para o uso diário na cidade. A cor preta elegante não só chama atenção, mas também reflete minha paixão por motocicletas. Ao longo dos anos, essa moto me proporcionou inúmeras aventuras e memórias inesquecíveis.",
     galleryImages: [
 
     ],
-    videoUrl: "../src/video/150-preta.mp4",
+    videoUrl: "./src/video/150-preta.mp4",
   },
 
 
